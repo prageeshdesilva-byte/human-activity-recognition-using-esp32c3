@@ -6,7 +6,7 @@ A lightweight, low-cost wearable Human Activity Recognition (HAR) system built w
 
 ## System Architecture
 
-The setup consists of two independent wearable nodes communicating wirelessly (e.g., via BLE / ESP-NOW / Wi-Fi) with a host computer or central receiver for real-time logging and activity classification:
+The setup consists of two independent wearable nodes communicating wirelessly with a central receiver connected to a host computer for data logging and real-time activity classification:
 
 - **Wrist Node:** Captures upper-limb gestures, arm swings, and fine hand/arm movements.
 - **Hip Node:** Captures core body posture, locomotion cadence, and center-of-mass orientation.
@@ -15,7 +15,7 @@ The setup consists of two independent wearable nodes communicating wirelessly (e
 
 ## Hardware Components
 
-Each wearable node uses only two core electronic components (plus a LiPo battery/power source):
+Each wearable node uses only two core electronic components (plus a battery/power source):
 
 | Component | Quantity (Total) | Role |
 | :--- | :---: | :--- |
@@ -35,7 +35,6 @@ Each wearable node uses only two core electronic components (plus a LiPo battery
 
 ## Recognized Activities
 
-*(Update this list with the exact classes your model is trained on)*
 - Walking
 - Sitting
 - Standing / Idle
@@ -46,9 +45,9 @@ Each wearable node uses only two core electronic components (plus a LiPo battery
 ## Project Structure
 
 ```text
-├── firmware/
-│   ├── wrist_node/          # ESP32-C3 firmware for the wrist IMU
-│   └── hip_node/            # ESP32-C3 firmware for the hip IMU
-├── data_collection/         # Host script to receive, synchronize, and log CSV sensor streams
-├── model/                   # Training notebooks, feature scaling, and trained HAR classifier
+├── firmware/                # ESP32-C3 Arduino firmware for Wrist, Hip, and Receiver nodes
+├── dara_collection/         # Python script to receive and record labeled CSV sensor streams
+├── Model/                   # Jupyter notebook (HAR_using_LSTM.ipynb) for LSTM model training
+├── Real_time_HAR/           # Real-time inference script (lstm_with_calibiration.py)
+├── LICENSE
 └── README.md
