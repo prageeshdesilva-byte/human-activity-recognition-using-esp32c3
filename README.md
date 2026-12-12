@@ -21,7 +21,7 @@ The setup consists of two independent wearable nodes communicating wirelessly wi
 ├── Real_time_HAR/           # Real-time inference script (lstm_with_calibiration.py)
 ├── LICENSE
 └── README.md
----
+```
 ## Hardware Components
 
 Each wearable node uses only two core electronic components (plus a battery/power source):
