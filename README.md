@@ -28,8 +28,8 @@ Each wearable node uses only two core electronic components (plus a battery/powe
 | :--- | :--- | :--- |
 | **VCC** | `3.3V` | Regulated 3.3V power supply |
 | **GND** | `GND` | Common ground |
-| **SDA** | `GPIO 6` | I2C Data *(update if using custom pins)* |
-| **SCL** | `GPIO 7` | I2C Clock *(update if using custom pins)* |
+| **SDA** | `GPIO 7` | I2C Data *(update if using custom pins)* |
+| **SCL** | `GPIO 6` | I2C Clock *(update if using custom pins)* |
 
 ---
 
