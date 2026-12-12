@@ -12,6 +12,15 @@ The setup consists of two independent wearable nodes communicating wirelessly wi
 - **Hip Node:** Captures core body posture, locomotion cadence, and center-of-mass orientation.
 
 ---
+## Project Structure
+
+```text
+├── firmware/                # ESP32-C3 Arduino firmware for Wrist, Hip, and Receiver nodes
+├── dara_collection/         # Python script to receive and record labeled CSV sensor streams
+├── Model/                   # Jupyter notebook (HAR_using_LSTM.ipynb) for LSTM model training
+├── Real_time_HAR/           # Real-time inference script (lstm_with_calibiration.py)
+├── LICENSE
+└── README.md
 
 ## Hardware Components
 
@@ -33,21 +42,4 @@ Each wearable node uses only two core electronic components (plus a battery/powe
 
 ---
 
-## Recognized Activities
 
-- Walking
-- Sitting
-- Standing / Idle
-- Daily functional tasks (e.g., sweeping, wheelchair propulsion)
-
----
-
-## Project Structure
-
-```text
-├── firmware/                # ESP32-C3 Arduino firmware for Wrist, Hip, and Receiver nodes
-├── dara_collection/         # Python script to receive and record labeled CSV sensor streams
-├── Model/                   # Jupyter notebook (HAR_using_LSTM.ipynb) for LSTM model training
-├── Real_time_HAR/           # Real-time inference script (lstm_with_calibiration.py)
-├── LICENSE
-└── README.md
